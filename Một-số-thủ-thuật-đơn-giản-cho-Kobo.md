@@ -1,0 +1,61 @@
+# Một số thủ thuật đơn giản cho Kobo 
+
+Hầu hết là các tính năng ẩn hoặc đang thử nghiệm, chỉ cần kích hoạt và không phải "hack" hay sửa file hệ thống.
+
+## Bật các tính năng ẩn
+
+Chỉnh sửa file **.kobo/Kobo/Kobo eReader.conf**, thêm những code được chia sẻ vào cuối.
+
+### Screenshot
+
+```yaml
+[FeatureSettings]
+Screenshots=true
+```
+
+Sau đó khi nhấn nút nguồn sẽ kích hoạt chụp màn hình thay vì sleep như bình thường. Chỉ nên bật nếu bạn có dùng Sleep Cover.
+
+### Chế độ màn hình ngang
+
+```yaml
+[DeveloperSettings]
+ForceAllowLandscape=true
+```
+
+Tùy chỉnh này sẽ bật một nút xoay màn hình ở trang Home, tuy nhiên chỉ có 2 hướng.
+
+_Còn khá nhiều tùy chỉnh có thể thực hiện bằng cách chỉnh sửa **Kobo eReader.conf**, tuy nhiên không phải tất cả đều có ích, hầu hết đã có trong cài đặt của Kobo. Xem thêm [tại đây](https://wiki.mobileread.com/wiki/Kobo_Configuration_Options), lưu ý cột **Status** nên là WORKING._
+
+## Screensaver - đổi hình nền ngẫu nhiên khi sleep
+
+1. Trong thư mục **.kobo**, tạo một thư mục có tên **screensaver**.
+1. Chép hình nền vào thư mục vừa tạo, lưu ý phải
+    - Định dạng ảnh phải là **PNG**.
+    - Tỉ lệ ảnh nên là **3:4** để hiển thị toàn màn hình.
+    - Kích thước ảnh nên dùng _(px)_: 500x675, 600×800, 768×1024, 1080×1440, 1264x1680
+1. Ngắt kết nối với máy tính.
+1. Cài đặt **Settings > Energy saving and privacy**, bật các mục:
+    - Show current read
+    - Show book covers full screen
+
+Giới thiệu trang [PNGGuru](https://www.pngguru.com/free-transparent-background-png-clipart-kmlny) có nhiều hình đẹp và cho phép tùy chỉnh kích thước tải xuống.
+
+## Ẩn Kobo Store
+
+Đơn giản là bật **Parental Controls** trong **Settings > Accounts**.
+
+Tùy chọn này sẽ hữu ích cho những bạn không hoặc ít mua sách trên Store như mình, nó sẽ giúp trang Home gọn gàng hơn nhiều, tuy nhiên đừng quên mã PIN đấy.
+
+## Thêm font tùy chỉnh
+
+Tạo một thư mục **fonts** trong thư mục gốc của Kobo và chép font cần vào đó.
+
+1. Định dạng font phải là TTF/OTF.
+1. Nên có đủ 4 kiểu thường, đậm, nghiêng, đậm-nghiêng. Ví dụ với font `Linux Libertine`: 
+    - Linux Libertine.ttf (hoặc Linux Libertine-Regular.ttf)
+    - Linux Libertine-Italic.ttf
+    - Linux Libertine-Bold.ttf
+    - Linux Libertine-BoldItalic.ttf
+1. Tên file phải kết thúc với `-Bold`, `-Italic`, `-BoldItalic`, hoặc `b`, `i`, `z` tương ứng.
+
+Quy tắc nhiêu khê là thế, nhưng lại rất dễ dàng tải các font thừa tiêu chuẩn từ [Google Fonts](https://fonts.google.com/?subset=vietnamese&stylecount=4).
