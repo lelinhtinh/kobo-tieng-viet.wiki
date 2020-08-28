@@ -1,1 +1,1 @@
-[Mục lục](https://github.com/lelinhtinh/kobo-tieng-viet/wiki)
+[**Trang chủ**](https://lelinhtinh.github.io/kobo-tieng-viet/)
