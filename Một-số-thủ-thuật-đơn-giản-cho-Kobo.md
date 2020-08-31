@@ -29,7 +29,7 @@ _Còn khá nhiều tùy chỉnh có thể thực hiện bằng cách chỉnh s�
 ## Screensaver - đổi hình nền ngẫu nhiên khi sleep
 
 1. Trong thư mục **.kobo**, tạo một thư mục có tên **screensaver**.
-1. Chép hình nền vào thư mục vừa tạo, lưu ý phải
+1. Chép hình nền vào thư mục vừa tạo, lưu ý:
     - Định dạng ảnh phải là **PNG**.
     - Tỉ lệ ảnh nên là **3:4** để hiển thị toàn màn hình.
     - Kích thước ảnh nên dùng _(px)_: 500x675, 600×800, 768×1024, 1080×1440, 1264x1680
