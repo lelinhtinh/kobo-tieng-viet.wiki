@@ -45,7 +45,7 @@ Xem hướng dẫn [One-Click Install Packages for KOReader & Plato](https://www
 #### Nhược điểm
 
 - Không hỗ trợ tra từ điển.
-- Đèn màn hình không tự động thiết lập theo môi trường, tuy nhiên có cài đặt thay đổi theo khung giờ.
+- Đèn màn hình có tùy chọn thay đổi theo thời gian nhưng không được thiết lập tự động.
 
 ### [KOReader](https://github.com/koreader/koreader)
 
@@ -60,7 +60,7 @@ Xem hướng dẫn [One-Click Install Packages for KOReader & Plato](https://www
 #### Nhược điểm
 
 - Tính năng đồng bộ thường bị chậm, đôi lúc bị mất vị trí đọc sách hiện tại.
-- Đèn màn hình không tự động thiết lập theo môi trường.
+- Không có tùy chọn đèn màn hình theo thời gian.
 - Kết nối USB với máy tính khá rắc rối.
 - Cực chậm với sách lớn khoảng 5MB trở lên, chậm ngay cả khi đổi kích thước chữ, font chữ, ...
 
