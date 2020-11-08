@@ -8,7 +8,7 @@ Truy cập trang [Kobo Firmware Downloads](https://pgaskin.github.io/KoboStuff/k
 
 Ngoài ra, bạn cũng có thể tìm link tải từ trang [MobileRead wiki](https://wiki.mobileread.com/wiki/Kobo_Firmware_Releases#Firmware_Download_Link).
 
-## Cách hạ cấp
+## Cài đặt
 
 1. Trên Kobo, tắt Wifi hoặc automatic sync trong **Settings > Syncing and updates**.
 1. Kết nối Kobo với máy tính.
