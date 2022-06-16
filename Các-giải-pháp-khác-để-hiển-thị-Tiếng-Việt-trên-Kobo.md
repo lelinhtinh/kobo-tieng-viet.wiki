@@ -41,11 +41,12 @@ Xem hướng dẫn [One-Click Install Packages for KOReader & Plato](https://www
 - Giao diện đơn giản, gọn gàng.
 - Khả năng xoay lật mọi hướng.
 - Có các ứng dụng hữu ích: Máy tính, bảng vẽ, ...
+- Đèn màn hình có tùy chọn thay đổi theo thời gian.
+- Hỗ trợ từ điển StarDict.
 
 #### Nhược điểm
 
-- Không hỗ trợ tra từ điển.
-- Đèn màn hình có tùy chọn thay đổi theo thời gian nhưng không được thiết lập tự động.
+- Không hỗ trợ đồng bộ sách.
 
 ### [KOReader](https://github.com/koreader/koreader)
 
