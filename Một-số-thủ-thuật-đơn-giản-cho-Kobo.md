@@ -71,7 +71,8 @@ Một số lợi ích từ việc chuyển đổi này:
 
 ## Nghe mp3
 
-Tính năng này chỉ áp dụng cho các máy có chức năng nghe audiobook như: Kobo Clara 2E, Kobo Sage, Kobo Libra 2, Kobo Elipsa, Kobo Elipsa 2E
+Tính năng này chỉ áp dụng cho các máy có chức năng nghe audiobook như: Kobo Clara 2E, Kobo Sage, Kobo Libra 2, Kobo Elipsa, Kobo Elipsa 2E.
+
 Ngoài việc mua audiobook từ Kobo Store, bạn có thể tự tạo danh sách phát cho mình bằng cách:
 
 1. Chép các file `.mp3` vào chung một folder
