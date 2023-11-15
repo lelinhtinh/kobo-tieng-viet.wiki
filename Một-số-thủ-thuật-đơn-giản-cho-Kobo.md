@@ -38,8 +38,6 @@ _Còn khá nhiều tùy chỉnh có thể thực hiện bằng cách chỉnh s�
     - Show current read
     - Show book covers full screen
 
-Giới thiệu trang [PNGGuru](https://www.pngguru.com/free-transparent-background-png-clipart-kmlny) có nhiều hình đẹp và cho phép tùy chỉnh kích thước tải xuống.
-
 ## Ẩn Kobo Store
 
 Đơn giản là bật **Parental Controls** trong **Settings > Accounts**.
@@ -59,3 +57,25 @@ Tạo một thư mục **fonts** trong thư mục gốc của Kobo và chép fon
 1. Tên file phải kết thúc với `-Bold`, `-Italic`, `-BoldItalic`, hoặc `b`, `i`, `z` tương ứng.
 
 Quy tắc nhiêu khê là thế, nhưng lại rất dễ dàng tải các font thừa tiêu chuẩn từ [Google Fonts](https://fonts.google.com/?subset=vietnamese&stylecount=4).
+
+## Chuyển đổi định dạng kepub
+
+Kobo có thể đọc file `.epub`, tuy nhiên bạn nên chuyển sang định dạng cho Kobo bằng công cụ **Kepubify** web [tại đây](https://pgaskin.net/kepubify/try/). Hoặc, tải xuống ứng dụng để có hiệu suất tốt hơn [tại đây](https://pgaskin.net/kepubify/dl/).
+
+Một số lợi ích từ việc chuyển đổi này:
+
+* Thống kê thời gian đọc sách chi tiết.
+* Hiệu suất tốt hơn ở các thao tác chuyển trang, đánh dấu, đổi font chữ, ...
+* Tính năng chuyển trang nhanh bằng cách chạm giữ góc cạnh dưới màn hình.
+* Hỗ trợ các tính năng của EPUB 3 như dàn trang, công thức toán học, HTML5, chú thích chân trang, ...
+
+## Nghe mp3
+
+Tính năng này chỉ áp dụng cho các máy có chức năng nghe audiobook như: Kobo Clara 2E, Kobo Sage, Kobo Libra 2, Kobo Elipsa, Kobo Elipsa 2E
+Ngoài việc mua audiobook từ Kobo Store, bạn có thể tự tạo danh sách phát cho mình bằng cách:
+
+1. Chép các file `.mp3` vào chung một folder
+2. Nén folder dưới định dạng `.zip`
+3. Đổi đuôi `.zip` thành `.mp3z`
+
+_**Lưu ý**: Kobo không thể vừa mở audio vừa đọc sách nên tính năng này chỉ thích hợp để nghe đọc truyện, podcast hơn là thưởng thức nhạc._
