@@ -40,9 +40,12 @@ _Còn khá nhiều tùy chỉnh có thể thực hiện bằng cách chỉnh s�
 
 ## Ẩn Kobo Store
 
-Đơn giản là bật **Parental Controls** trong **Settings > Accounts**.
+```yaml
+[ApplicationPreferences]
+SideloadedMode=true
+```
 
-Tùy chọn này sẽ hữu ích cho những bạn không hoặc ít mua sách trên Store như mình, nó sẽ giúp trang Home gọn gàng hơn nhiều, nhớ đừng quên mã PIN đấy.
+Tùy chọn này sẽ hữu ích cho những bạn không hoặc ít mua sách trên Store. Tài khoản Kobo sẽ không còn bắt buộc, không đồng bộ hóa. Màn hình chính được thay thế bằng **My Books**. Biểu tượng **Discover** được thay thế bằng **Activity**.
 
 ## Thêm font tùy chỉnh
 
