@@ -4,7 +4,7 @@ Hầu hết là các tính năng ẩn hoặc đang thử nghiệm, chỉ cần k
 
 ## Bật các tính năng ẩn
 
-Chỉnh sửa file **.kobo/Kobo/Kobo eReader.conf**, thêm những code được chia sẻ vào cuối.
+Chỉnh sửa file **.kobo/Kobo/Kobo eReader.conf**, thêm những code được chia sẻ vào nhóm được đánh dấu, ví dụ `[FeatureSettings]`. Nếu không có thì tạo mới.
 
 ### Screenshot
 
@@ -22,7 +22,7 @@ Sau đó khi nhấn nút nguồn sẽ kích hoạt chụp màn hình thay vì sl
 ForceAllowLandscape=true
 ```
 
-Tùy chỉnh này sẽ bật một nút xoay màn hình ở trang Home, tuy nhiên chỉ có 2 hướng.
+Tùy chỉnh này sẽ bật một nút xoay màn hình ở trang **Home**, tuy nhiên chỉ có 2 hướng.
 
 ### Ẩn Kobo Store
 
@@ -59,7 +59,7 @@ Tạo một thư mục **fonts** trong thư mục gốc của Kobo và chép fon
     - Linux Libertine-BoldItalic.ttf
 1. Tên file phải kết thúc với `-Bold`, `-Italic`, `-BoldItalic`, hoặc `b`, `i`, `z` tương ứng.
 
-Quy tắc nhiêu khê là thế, nhưng lại rất dễ dàng tải các font thừa tiêu chuẩn từ [Google Fonts](https://fonts.google.com/?subset=vietnamese&stylecount=4).
+Quy tắc nhiêu khê là thế, nhưng lại rất dễ dàng tải các font thừa tiêu chuẩn từ [Google Fonts](https://fonts.google.com/?stylecount=4&lang=vi_Latn&script=Latn).
 
 ## Chuyển đổi định dạng kepub
 
