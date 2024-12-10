@@ -24,6 +24,15 @@ ForceAllowLandscape=true
 
 Tùy chỉnh này sẽ bật một nút xoay màn hình ở trang Home, tuy nhiên chỉ có 2 hướng.
 
+### Ẩn Kobo Store
+
+```yaml
+[ApplicationPreferences]
+SideloadedMode=true
+```
+
+Tùy chọn này sẽ hữu ích cho những bạn không hoặc ít mua sách trên Store. Tài khoản Kobo sẽ không còn bắt buộc, không đồng bộ hóa. Màn hình chính được thay thế bằng **My Books**. Biểu tượng **Discover** được thay thế bằng **Activity**.
+
 _Còn khá nhiều tùy chỉnh có thể thực hiện bằng cách chỉnh sửa **Kobo eReader.conf** nhưng không phải tất cả đều có ích, hầu hết đã có trong cài đặt của Kobo. Xem thêm [tại đây](https://wiki.mobileread.com/wiki/Kobo_Configuration_Options), lưu ý cột **Status** nên là WORKING._
 
 ## Screensaver - đổi hình nền ngẫu nhiên khi sleep
@@ -37,15 +46,6 @@ _Còn khá nhiều tùy chỉnh có thể thực hiện bằng cách chỉnh s�
 1. Cài đặt **Settings > Energy saving and privacy**, bật các mục:
     - Show current read
     - Show book covers full screen
-
-## Ẩn Kobo Store
-
-```yaml
-[ApplicationPreferences]
-SideloadedMode=true
-```
-
-Tùy chọn này sẽ hữu ích cho những bạn không hoặc ít mua sách trên Store. Tài khoản Kobo sẽ không còn bắt buộc, không đồng bộ hóa. Màn hình chính được thay thế bằng **My Books**. Biểu tượng **Discover** được thay thế bằng **Activity**.
 
 ## Thêm font tùy chỉnh
 
